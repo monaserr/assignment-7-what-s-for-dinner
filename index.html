@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>What's For Dinner</title>
+  </head>
+  <body>
+    <header class="top-header">
+      <div class="nav-container">
+        <div class="nav-inner">
+          <div class="logo-side">
+            <div class="logo-circle">
+              <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div>
+              <h1>What's For Dinner</h1>
+              <p>Your daily meal inspiration</p>
+            </div>
+          </div>
+          <div class="header-actions">
+            <button class="header-icon" type="button">
+              <i class="fa-regular fa-bookmark"></i>
+            </button>
+            <button class="header-icon" type="button">
+              <i class="fa-solid fa-clock-rotate-left"></i>
+            </button>
+            <button class="header-icon" type="button">
+              <i class="fa-solid fa-gear"></i>
+            </button>
+            <img class="avatar-img" src="imgs/avatar.jpg" alt="Profile" />
+          </div>
+          <button class="hamburger" type="button" onclick="toggleMenu()">
+            <span class="ham-line ham-line-1"></span>
+            <span class="ham-line ham-line-2"></span>
+            <span class="ham-line ham-line-3"></span>
+          </button>
+        </div>
+        <div class="mobile-menu d-none" id="mobileMenu">
+          <button
+            class="menu-item"
+            type="button"
+          >
+            <i class="fa-regular fa-bookmark"></i>Saved Recipes
+          </button>
+          <button
+            class="menu-item"
+            type="button"
+          >
+            <i class="fa-solid fa-clock-rotate-left"></i>Recent
+          </button>
+          <button
+            class="menu-item"
+            type="button"
+          >
+            <i class="fa-solid fa-gear"></i>Settings
+          </button>
+          <button
+            class="menu-item active-menu-item"
+            type="button"
+          >
+            <img
+              class="menu-avatar"
+              src="imgs/avatar.jpg"
+              alt="Profile"
+            />Profile
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="meal-card" id="mealCard"></div>
+    </main>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>
